@@ -1,6 +1,6 @@
-# 🏥 Life Insurance Recommender System
+# 🏥 Life Insurance Recommendation System
 
-**Perfect for 4th Year CSE Students!** A full-stack web application that demonstrates ML concepts, frontend development, and backend APIs with Indian context.
+A full-stack web application that demonstrates ML concepts, frontend development, and backend APIs with Indian context.
 
 ## 🎯 Project Overview
 
@@ -124,7 +124,7 @@ curl -X POST http://127.0.0.1:8000/api/retrain \
 
 Trained pipeline is saved to: `backend/app/services/rf_pipeline.joblib`.
 
-## 🎓 Educational Value for CSE Students
+## 🎓 Educational Value
 
 ### ML Concepts Learned
 1. **Feature Engineering**: Converting categorical data to numerical
