@@ -1,11 +1,11 @@
 # 🏥 Life Insurance Recommendation System
 
-A full-stack web application that demonstrates ML concepts, frontend development, and backend APIs with Indian context.
+A full-stack web application that demonstrates ML concepts, frontend development, and backend APIs .
 
 ## 🎯 Project Overview
 
 This project showcases:
-- **Frontend**: React.js with beautiful Indian luxury UI using Tailwind CSS
+- **Frontend**: React.js with UI using Tailwind CSS
 - **Backend**: Flask API with Python
 - **ML Model**: RandomForestRegressor with synthetic, debiased training pipeline
 - **Indian Context**: Rupee symbols, Indian insurance companies (LIC, HDFC Life, ICICI Prudential)
@@ -14,16 +14,14 @@ This project showcases:
 
 ### Frontend (React.js)
 - Multi-step form with validation (simplified to essential questions)
-- Beautiful Indian luxury UI with amber/orange color scheme
+- Simple UI with amber/orange color scheme
 - Policy comparison and recommendations
 - Responsive design for all devices
-- Indian rupee symbols (₹) throughout
 
 ### Backend (Flask API)
 - RESTful API endpoints
 - CORS enabled for frontend communication
 - ML-powered policy recommendations
-- Indian insurance companies integration
 
 ### ML Model (Random Forest)
 - **Feature Engineering**: Domain encodings for Indian insurance inputs
@@ -137,13 +135,6 @@ Trained pipeline is saved to: `backend/app/services/rf_pipeline.joblib`.
 2. **Backend**: REST APIs, CORS, data processing
 3. **Integration**: Frontend-backend communication
 
-### Indian Context
-- Indian insurance companies (LIC, HDFC Life, ICICI Prudential, SBI Life, Bajaj Allianz)
-- Rupee currency formatting (₹)
-- Indian income ranges (₹3 Lakhs - ₹30 Lakhs+)
-- Indian coverage amounts (₹10 Lakhs - ₹2 Crore+)
-- Indian premium budgets (₹2,000 - ₹30,000+ per month)
-
 ## 📊 ML Model Explanation
 
 The recommender uses a RandomForest regression pipeline trained on realistic, debiased synthetic data:
@@ -165,8 +156,7 @@ After completing this project, you'll understand:
 - How to build a full-stack web application
 - Basic ML concepts and implementation
 - API development with Flask
-- Frontend development with React
-- Indian business context in software development
+- Frontend development with Reactt
 
 ## 🔧 Customization
 
@@ -189,17 +179,10 @@ The application uses a simplified 5-step form:
 
 ## 🎨 Design Features
 
-- **Indian Luxury Theme**: Amber/orange color scheme
 - **Rupee Integration**: All amounts in ₹ format
 - **Clean UI**: Simplified design without unnecessary features
 - **Responsive**: Works on all devices
 - **Professional**: Perfect for portfolio presentation
-
-## 📱 Contact Information
-
-- **Email**: support@lifeguard.com
-- **Phone**: +91 98765 43210
-- **Copyright**: © 2025 LifeGuard. All rights reserved.
 
 ## 🚨 Troubleshooting
 
@@ -224,25 +207,23 @@ python app/main.py
 - **Module not found**: Run commands from correct directories
 - **Port conflicts**: Check if ports 3000 and 8000 are available
 
-## 📚 Notes for Students
+## 📚 Note
 
 This project is designed to be:
 - **Beginner-friendly**: No complex ML libraries
 - **Educational**: Well-commented code explaining concepts
 - **Practical**: Real-world application
-- **Indian-focused**: Relevant to Indian market
 - **Portfolio-ready**: Professional-looking project for interviews
 
 ## 🎉 Success!
 
 Once both servers are running:
 1. Open `http://localhost:3000` in your browser
-2. Fill out the insurance form with Indian details
+2. Fill out the insurance form 
 3. Submit to see ML-powered recommendations
-4. View policy details with Indian rupee formatting
-5. Experience the luxury Indian UI design
+4. View policy details 
 
-**Perfect for showcasing your CSE skills in ML, frontend, and backend development!** 🚀
+
 
 ---
 
